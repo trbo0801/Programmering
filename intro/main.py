@@ -1,0 +1,8 @@
+print("hejsan")
+print("vad heter du gubbe lilla?")
+namn = input()
+print("hej", namn, "vad gubbig du är")
+print("Hur gammal är du?")
+ålder = input()
+ålder = int(ålder)
+print("oj då", namn, "du är", ålder + 10, "om 10 år")
